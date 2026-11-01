@@ -4,6 +4,7 @@ config/
 /data/
 /.vscode/settings.json
 /.eslintcache
+/.coderabbit.yaml
 /page.wiki
 /build
 /server/lib

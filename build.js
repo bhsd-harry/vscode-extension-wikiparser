@@ -10,7 +10,7 @@ const /** @type {esbuild.Plugin} */ plugin = {
 	setup(build) {
 		build.onLoad(
 			// oxlint-disable-next-line require-unicode-regexp
-			{filter: /\/(?:modes|definition|regex|common\/dist\/color|lib\/lsp)\.js$/},
+			{filter: /\/(?:modes|definition|regex|common\/dist\/color|lib\/lsp|nodejs\/dist\/index)\.js$/},
 			({path: p}) => {
 				const base = path.basename(p, '.js');
 				// 不能使用 ReplacableString
@@ -25,6 +25,12 @@ const /** @type {esbuild.Plugin} */ plugin = {
 					case 'definition':
 						contents = contents.replaceAll(
 							/^([ \t]*)(average|difference|fromMode|interpolate|ranges|serialize): .+$[\s\S]+?^\1\},?$/gmu,
+							'',
+						);
+						break;
+					case 'index':
+						contents = contents.replaceAll(
+							/^(?:import .+ from 'node:inspector\/promises'|export (?:const (?!getEmail ).+(?:(?<!;)$[\s\S]+?^\})?|\* .+));$/gmu,
 							'',
 						);
 						break;

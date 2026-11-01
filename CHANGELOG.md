@@ -1,4 +1,12 @@
 <!-- markdownlint-disable first-line-h1 line-length -->
+## v1.8.1
+
+*2026-11-29*
+
+**Fixed**
+
+- When configuration changes, the diagnostics are now refreshed after the configuration changes are applied
+
 ## v1.8.0
 
 *2026-10-03*

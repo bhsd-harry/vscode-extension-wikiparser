@@ -57,7 +57,8 @@ In the wikitext, the tag is substituted by the content (single-level evaluation 
 		'{{=}}',
 		'{{ = }}',
 		0,
-		`Used to include an equal sign.
+		// eslint-disable-next-line @stylistic/max-len
+		`Used to include an escaped equal sign (\`=\`) character as part of template or parser function arguments to prevent interpretation as a name-value separator during expansion.
 
 See [help](https://www.mediawiki.org/wiki/Help:Extension:ParserFunctions#Raw_equal_signs) for further explanation.`,
 		range(0, 7),

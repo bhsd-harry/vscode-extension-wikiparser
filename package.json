@@ -1,6 +1,6 @@
 {
 	"name": "vscode-extension-wikiparser",
-	"version": "1.8.0",
+	"version": "1.8.1",
 	"description": "Language server extension for MediaWiki Wikitext that supports linting, autocomplete, and more.",
 	"displayName": "WikiParser Language Server",
 	"categories": [
@@ -116,16 +116,16 @@
 		"vscode-languageserver-textdocument": "^1.0.16"
 	},
 	"devDependencies": {
-		"@bhsd/code-standard": "^5.1.0",
-		"@bhsd/test-util": "^3.3.0",
-		"@oxlint/migrate": "^1.89.0",
-		"@vscode/vsce": "^4.0.0",
+		"@bhsd/code-standard": "^5.2.0",
+		"@bhsd/test-util": "^3.3.1",
+		"@oxlint/migrate": "^1.94.0",
+		"@vscode/vsce": "^4.1.0",
 		"esbuild": "^0.28.2",
-		"eslint": "^10.14.0",
+		"eslint": "^10.16.0",
 		"mathoid-texvcjs": "^0.6.0",
-		"oxlint": "^1.89.0",
+		"oxlint": "^1.94.0",
 		"typescript": "^6.0.3",
-		"wikilint": "^2.48.1"
+		"wikilint": "^3.2.0"
 	},
 	"engines": {
 		"node": "^22.13.0 || >=24.11.0",

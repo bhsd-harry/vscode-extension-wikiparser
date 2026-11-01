@@ -90,6 +90,7 @@ const getSetting = async ({textDocument: {uri}}: {textDocument: TextDocumentIden
 			linter: {...defaultSettings.linter, ...settings?.linter},
 		};
 	} catch {
+		documentSettings.delete(uri);
 		return defaultSettings;
 	}
 };
@@ -172,11 +173,11 @@ connection?.onInitialized(() => {
 
 connection?.onDidChangeConfiguration(() => {
 	documentSettings.clear();
-	void connection!.languages.diagnostics.refresh();
 	(async () => {
 		for (const doc of docs.all()) {
 			await setTarget(doc);
 		}
+		void connection!.languages.diagnostics.refresh();
 	})();
 });
 

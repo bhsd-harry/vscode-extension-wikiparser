@@ -19,6 +19,7 @@ eslint.*.mjs
 .markdownlint.json
 .gitignore
 .oxlintrc.json
+.coderabbit.yaml
 node_modules/*/lib/esm/
 node_modules/**/*.d.ts
 node_modules/**/*.map

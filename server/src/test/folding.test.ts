@@ -134,6 +134,7 @@ describe('FoldingRange (JSON)', () => {
 				),
 			),
 			[
+				foldingRange(1, 5, 'region'),
 				foldingRange(2, 4, 'array'),
 				foldingRange(1, 5, 'object'),
 			],

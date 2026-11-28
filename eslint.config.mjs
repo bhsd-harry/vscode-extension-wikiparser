@@ -1,8 +1,10 @@
-import {jsDoc, node, extend, getOxlintConfig} from '@bhsd/code-standard'; // eslint-disable-line n/no-unpublished-import
+// eslint-disable-next-line n/no-unpublished-import
+import {jsDoc, node, reDoS, extend, getOxlintConfig} from '@bhsd/code-standard';
 
 const config = getOxlintConfig(extend(
 	jsDoc,
 	...node,
+	...reDoS,
 	{
 		ignores: ['server/lib/'],
 	},
@@ -25,6 +27,7 @@ const config = getOxlintConfig(extend(
 		files: ['server/src/test/*.ts'],
 		rules: {
 			'@typescript-eslint/strict-void-return': 0,
+			'redos/no-vulnerable': 0,
 		},
 	},
 ));

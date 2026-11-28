@@ -31,6 +31,7 @@ import {
 	provideInlayHints,
 } from './lsp';
 import type {TextDocumentIdentifier, FullDocumentDiagnosticReport} from 'vscode-languageserver/node';
+import type {LintConfig, ConfigData} from 'wikilint';
 
 declare interface Settings {
 	linter: {
@@ -105,7 +106,7 @@ const setTarget = async (doc: TextDocumentIdentifier): Promise<void> => {
 		// oxlint-disable-next-line @typescript-eslint/no-require-imports
 		Parser.lintConfig = require(
 			path.isAbsolute(lintConfig) ? lintConfig : path.join(fileURLToPath(uri), '..', lintConfig),
-		) as Parser.LintConfig;
+		) as LintConfig;
 	} catch {}
 	if (config) {
 		let dir = path.join('..', '..'); // eslint-disable-line no-useless-assignment
@@ -113,7 +114,7 @@ const setTarget = async (doc: TextDocumentIdentifier): Promise<void> => {
 		try {
 			lsp.config = Parser.getConfig(
 				// oxlint-disable-next-line @typescript-eslint/no-require-imports
-				require(path.isAbsolute(config) ? config : path.join(dir, config)) as Parser.ConfigData,
+				require(path.isAbsolute(config) ? config : path.join(dir, config)) as ConfigData,
 			);
 			return;
 		} catch {}

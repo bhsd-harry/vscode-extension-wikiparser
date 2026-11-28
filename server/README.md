@@ -11,6 +11,16 @@
 implementation for [Wikitext](https://www.mediawiki.org/wiki/Wikitext)
 powered by [WikiLint](https://www.npmjs.com/package/wikilint).
 
+## Used by
+<!-- markdownlint-disable line-length -->
+<div align="center">
+<a href="https://helix-editor.com/" title="Helix"><img src="https://helix-editor.com/logo.svg" width="50" height="50" alt="Helix"></a>
+<a href="https://euporie.readthedocs.io/en/latest/" title="euporie"><img src="https://raw.githubusercontent.com/joouha/euporie/dev/docs/_static/favicon.svg" width="50" height="50" alt="euporie"></a>
+<a href="https://flow-control.dev/" title="Flow Control"><img src="https://github.com/neurocyte/flow-website/blob/master/assets/img/flow-control.png?raw=true" width="50" height="50" alt="Flow Control"></a>
+<a href="https://lsp.sublimetext.io/" title="LSP for Sublime Text"><img src="https://raw.githubusercontent.com/sublimelsp/LSP/main/icons/lsp_logo.svg" width="50" height="50" alt="LSP for Sublime Text"></a>
+</div>
+<!-- markdownlint-enable line-length -->
+
 ## Installation
 
 You can install this via [npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm):

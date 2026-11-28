@@ -51,9 +51,9 @@
 		}
 	},
 	"dependencies": {
-		"vscode-languageserver": "^11.0.0",
+		"vscode-languageserver": "^11.0.2",
 		"vscode-languageserver-textdocument": "^1.0.16",
-		"wikilint": "^3.2.0"
+		"wikilint": "^3.4.0"
 	},
 	"engines": {
 		"node": "^22.13.0 || >=24.11.0"

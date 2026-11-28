@@ -19,6 +19,7 @@
 			"tagNamePreference": {
 				"augments": "extends"
 			},
+			"ignoreInternal": true,
 			"ignorePrivate": true
 		}
 	},
@@ -176,6 +177,7 @@
 		"unicorn/consistent-template-literal-escape": "error",
 		"unicorn/empty-brace-spaces": "error",
 		"unicorn/error-message": "error",
+		"unicorn/escape-case": "error",
 		"unicorn/explicit-length-check": "error",
 		"unicorn/explicit-timer-delay": "error",
 		"unicorn/new-for-builtins": "error",
@@ -237,7 +239,6 @@
 		"unicorn/prefer-optional-catch-binding": "error",
 		"unicorn/prefer-prototype-methods": "error",
 		"unicorn/prefer-reflect-apply": "error",
-		"unicorn/prefer-regexp-test": "error",
 		"unicorn/prefer-single-call": "error",
 		"unicorn/prefer-spread": "error",
 		"unicorn/prefer-string-raw": "error",
@@ -255,6 +256,12 @@
 		"unicorn/throw-new-error": "error",
 		"array-callback-return": "error",
 		"no-constructor-return": "error",
+		"no-duplicate-imports": [
+			"error",
+			{
+				"allowSeparateTypeImports": true
+			}
+		],
 		"no-inner-declarations": [
 			"error",
 			"both"
@@ -379,6 +386,7 @@
 		],
 		"no-useless-concat": "error",
 		"no-useless-constructor": "error",
+		"no-useless-rename": "error",
 		"no-useless-return": "error",
 		"no-var": "error",
 		"no-void": [
@@ -419,6 +427,17 @@
 		"promise/prefer-await-to-then": "error",
 		"promise/spec-only": "error",
 		"jsdoc/check-tag-names": "warn",
+		"jsdoc/no-bad-blocks": [
+			"warn",
+			{
+				"preventAllMultiAsteriskBlocks": true
+			}
+		],
+		"jsdoc/require-asterisk-prefix": "warn",
+		"jsdoc/require-hyphen-before-param-description": [
+			"warn",
+			"never"
+		],
 		"jsdoc/require-param-description": "warn",
 		"jsdoc/require-param-name": "warn",
 		"jsdoc/require-param": [
@@ -555,7 +574,6 @@
 						"builtinGlobals": true
 					}
 				],
-				"no-unused-private-class-members": "off",
 				"no-use-before-define": [
 					"error",
 					{

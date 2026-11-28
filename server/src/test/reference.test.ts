@@ -245,15 +245,20 @@ describe('Reference', () => {
 			location(1, 9, 1, 18),
 		],
 	);
-	for (const character of [1, 4]) {
-		referencesTest(
-			`heading${character === 1 ? '' : '-title'}`,
-			`== h ==
+	referencesTest(
+		'heading',
+		`== h ==
 == i ==`,
-			character,
-			headings,
-		);
-	}
+		1,
+		headings,
+	);
+	referencesTest(
+		'heading-title',
+		`== h ==
+== i ==`,
+		4,
+		headings,
+	);
 	referencesTest(
 		'attr-value#name',
 		`<ref group = f name = f > </ref>

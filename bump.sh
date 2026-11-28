@@ -9,7 +9,7 @@ then
 	gh release create "$1" -F release-notes.md -t "v$1" --verify-tag --latest="${3-true}"
 	rm release-notes.md
 else
-	npm run lint && npm run build && npm test
+	node --run lint && node --run build && node --run test
 	if [[ $? -eq 0 ]]
 	then
 		for file in package.json server/package.json
